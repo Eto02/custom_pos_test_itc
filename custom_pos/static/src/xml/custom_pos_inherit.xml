@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+
+    <t t-name="custom_pos.NumpadInherit" t-inherit="point_of_sale.NumpadWidget" t-inherit-mode="extension"  owl="1">
+         <xpath expr="//button[hasclass('mode-button')][contains(.,'% Disc')]" position="attributes">
+            <attribute name="t-if">false</attribute>
+        </xpath>
+         <xpath expr="//button[hasclass('mode-button')][contains(.,'Price')]" position="attributes">
+            <attribute name="t-if">false</attribute>
+        </xpath>
+    </t>
+
+</templates>
